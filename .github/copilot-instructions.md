@@ -6,7 +6,7 @@ ZERO QUOTA (НУЛЕВАЯ КВОТА) is an independent industrial strategy and
 
 ## Source of truth
 
-- Read `README.md`, `PROJECT_STATUS.md`, and relevant documents before making changes.
+- Read `README.md` and relevant project documents before making changes. Read `PROJECT_STATUS.md` if it exists.
 - Treat `decisions/approved/` and `OWNER_DECISIONS.md` as the index of approved owner decisions.
 - `decisions/proposed/` and `OPEN_QUESTIONS.md` are not approved requirements.
 - If sources conflict, do not silently choose one. Report the conflict and ask for direction.
