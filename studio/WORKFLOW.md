@@ -8,7 +8,7 @@ This workflow is the shared process for human contributors and external AI colla
 2. **Triage:** The Studio Director coordinates priority, ownership, dependencies, and scope. Unclear product intent goes to the owner as an open question.
 3. **Plan:** Read the relevant approved decisions and documents. Record a proposal before work that would make or imply a significant design, technical, or production decision.
 4. **Execute:** Work on a branch. Keep the issue status accurate and record material discoveries, blockers, and disagreements in the issue or a linked document.
-5. **Review:** Open a pull request linked to the issue. Review against the acceptance criteria and approved decisions. Do not treat an agent's own output as accepted without review.
+5. **Review:** Open a pull request linked to the issue. Review against the acceptance criteria and approved decisions. The responsible specialist reviews their area. Add QA review for behavior or release-risk changes, Lead Developer review for technical implications, and other specialist review only when the change affects their discipline. Do not require every specialist to review every pull request.
 6. **Accept:** Merge only after required reviews and approvals. For owner-level decisions, obtain explicit owner approval first. Update the canonical documents and status.
 7. **Close:** Confirm acceptance criteria, link the resulting decision or artifact, and close the issue.
 

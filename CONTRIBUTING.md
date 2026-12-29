@@ -4,7 +4,7 @@ Welcome. This project is being established incrementally; a clearly labeled ques
 
 ## Before starting
 
-- Read [the workflow](studio/WORKFLOW.md) and [the decision policy](studio/DECISION_POLICY.md). Read `PROJECT_STATUS.md` if it exists.
+- Read [the workflow](studio/WORKFLOW.md) and [the decision policy](studio/DECISION_POLICY.md).
 - Find or create a GitHub Issue for the work. State the objective, responsible specialist, status, and acceptance criteria using the matching template.
 - Check relevant documentation and approved decisions. Do not change an approved decision as part of an unrelated task.
 

@@ -10,6 +10,7 @@
 
 - **Specialist:** [Role/person]
 - **Task status:** In review
+- **Relevant role review:** [Responsible specialist and any discipline-specific reviewers]
 
 ## Requirements and acceptance criteria
 
@@ -21,6 +22,7 @@
 - [ ] No unapproved proposal is presented as fact or silently treated as approved.
 - [ ] Any conflict, assumption, or unresolved question is documented.
 - [ ] Owner approval is explicitly recorded if this changes an owner-level decision.
+- [ ] Only relevant specialist reviews are requested; this PR does not require all six specialists.
 
 ## Validation
 

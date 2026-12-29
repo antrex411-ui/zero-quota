@@ -10,11 +10,12 @@ labels: ["type: bug"]
 - **Objective:**
 - **Context:** [Affected requirement/build/environment]
 - **Requirements:** [Expected behavior and source]
-- **Constraints:**
-- **Deliverables:**
+- **Constraints:** [Reproduction constraints, compatibility, or approved severity guidance]
+- **Deliverables:** [Fix or investigation and regression coverage]
 - **Acceptance criteria:**
 - **Status:** Backlog
 - **Responsible specialist:** QA Engineer (triage owner: [Unassigned])
+- **Open questions / risks:** [Unknowns, impact, and owner]
 
 ## Reproduction steps
 

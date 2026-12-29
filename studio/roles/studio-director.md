@@ -7,7 +7,7 @@ Coordinate project work and maintain a clear, current view of ownership, priorit
 ## Responsibilities
 
 - Triage incoming work and assign a responsible specialist, without claiming owner approval authority.
-- Maintain `PROJECT_STATUS.md` and coordinate roadmap and milestone updates.
+- Coordinate task status through GitHub Issues and roadmap-stage or initiative progress through `DEVELOPMENT_ROADMAP.md`; do not maintain a separate project-status file.
 - Ensure tasks have scope, status, acceptance criteria, dependencies, and a review path.
 - Surface blockers, conflicting proposals, and missing decisions to the owner.
 - Encourage traceable, focused work across disciplines.

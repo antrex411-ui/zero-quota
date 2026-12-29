@@ -7,15 +7,19 @@ labels: ["type: decision"]
 
 # Decision proposal
 
+- **Title / ID:** [Concise title / unique ID]
+- **Status:** Proposed — not approved
+- **Proposal owner:** [Person/role or Unassigned]
+- **Approver:** Project owner (identify person; currently unresolved)
+- **Date:** [YYYY-MM-DD]
+- **Related issue(s):** [Links]
 - **Objective:**
 - **Context:**
 - **Requirements:**
 - **Constraints:**
 - **Deliverables:** [Decision record and affected-document updates if approved]
 - **Acceptance criteria:** [Explicit owner approval recorded; proposal remains unapproved until then]
-- **Status:** Proposed
 - **Responsible specialist:** [Proposal owner/role]
-- **Approver:** Project owner (currently unassigned)
 
 ## Proposal and alternatives
 

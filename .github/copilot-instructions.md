@@ -6,7 +6,7 @@ ZERO QUOTA (НУЛЕВАЯ КВОТА) is an independent industrial strategy and
 
 ## Source of truth
 
-- Read `README.md` and relevant project documents before making changes. Read `PROJECT_STATUS.md` if it exists.
+- Read `README.md`, then the matching role and agent instructions, `studio/WORKFLOW.md`, `studio/DECISION_POLICY.md`, relevant approved decisions and project documents, and the assigned task. Use GitHub Issues for task statuses and `DEVELOPMENT_ROADMAP.md` for roadmap-stage or initiative progress.
 - Treat `decisions/approved/` and `OWNER_DECISIONS.md` as the index of approved owner decisions.
 - `decisions/proposed/` and `OPEN_QUESTIONS.md` are not approved requirements.
 - If sources conflict, do not silently choose one. Report the conflict and ask for direction.

@@ -8,6 +8,7 @@
 - **Acceptance criteria:** [Reproduction no longer occurs; relevant checks pass]
 - **Status:** Backlog
 - **Responsible specialist:** QA Engineer (triage owner: [Unassigned])
+- **Open questions / risks:** [Unknowns, impact, and owner]
 
 ## Reproduction
 
