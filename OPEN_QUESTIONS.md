@@ -14,6 +14,5 @@ These questions remain unresolved or partially resolved. A draft, delegation, or
 | OQ-008 | Which first-prototype numeric parameters and grid/camera dimensions are approved? | A1, A2, B10, B12, B13, C16 and D20 leave quantities, recipe rates/capacity, grid dimensions or camera limits unapproved. Balance v0.3 is a proposal only. | Game Designer / Lead Developer / project owner | Open |
 | OQ-009 | What role does the abandoned spaceport serve before interplanetary travel? | The concept explicitly says this requires an owner decision. | Project owner | Open |
 | OQ-010 | What are the detailed contact outcomes and political mechanics/endings? | E24/E25 establish narrative and political principles but leave contact resolution, mechanics, loyalty, diplomacy and endings unapproved. | World & Story / Game Designer / project owner | Open |
-| OQ-011 | How should the roadmap's QA scenario references 11–16 be reconciled with the current QA Test Plan? | The imported roadmap references scenarios 11–16, while `qa/QA_TEST_PLAN.md` currently lists only 01–10. No missing scenario IDs are inferred. | QA Engineer | Open |
 
 Resolve an item only when the owner explicitly confirms the answer. For partially resolved items, preserve the remaining uncertainty and link the relevant decision record or issue.

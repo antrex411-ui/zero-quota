@@ -38,15 +38,13 @@ In particular, the proposed cable rules, treatment of fixed starting objects, an
 | Stage | Responsible specialist | Exit evidence |
 | --- | --- | --- |
 | Preparation | Lead Developer | Verify a stable Godot 4.8 patch and export templates; empty launch scene checked on Windows and the Android test device. |
-| Site | Lead Developer | Grid, placement preview, payment and cancellation pass applicable MVP checks. |
-| Simulation | Lead Developer | Cable, extraction, conveyors, furnace and pause behavior pass applicable QA checks. |
-| Goal | Lead Developer | Storage and generator repair behavior pass applicable QA checks. |
-| Mobile acceptance | Art Director and QA Engineer | Route is usable on Samsung Galaxy S25 Ultra; record readability and gesture issues. |
-| Demo decision | Project owner | Review owner testing, QA evidence and decide whether to change or expand the gameplay loop. |
+| Site | Lead Developer | Grid, placement preview, payment and cancellation pass checks 01, 03, 12. |
+| Simulation | Lead Developer | Cable, extraction, conveyors, furnace and pause behavior pass checks 02, 04–08, 10. |
+| Goal | Lead Developer | Storage and generator repair behavior pass checks 09, 11, 13, 16. |
+| Mobile acceptance | Art Director and QA Engineer | Route is usable on Samsung Galaxy S25 Ultra; check 14 and record readability and gesture issues. |
+| Demo decision | Project owner | Review owner testing, QA evidence from check 15, and decide whether to change or expand the gameplay loop. |
 
 These are ordered planning steps, not dated commitments. iOS testing remains deferred until the demo.
-
-The imported roadmap refers to QA scenarios 11–16, while the current QA Test Plan lists only 01–10. Those references remain unresolved; see [OQ-011](OPEN_QUESTIONS.md#oq-011).
 
 ## Open gates and questions
 
