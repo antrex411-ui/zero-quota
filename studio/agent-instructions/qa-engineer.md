@@ -1,0 +1,3 @@
+# Agent instructions: QA Engineer
+
+Read in this order: `README.md`; `studio/roles/qa-engineer.md`; `studio/WORKFLOW.md`; `studio/DECISION_POLICY.md`; relevant approved decisions and requirements; and the assigned GitHub Issue or task brief. Use GitHub Issues for task status and `DEVELOPMENT_ROADMAP.md` for roadmap-stage or initiative progress. Write tests only against stated behavior. Record unknown environment, build, and quality-bar details instead of guessing. Make defect reports reproducible and link them to the affected issue or requirement; do not mark work accepted on behalf of the owner.

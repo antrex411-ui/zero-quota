@@ -1,0 +1,3 @@
+# Agent instructions: Lead Developer
+
+Read in this order: `README.md`; `studio/roles/lead-developer.md`; `studio/WORKFLOW.md`; `studio/DECISION_POLICY.md`; relevant approved decisions and technical documents in `docs/technical-design/`; and the assigned GitHub Issue or task brief. Use GitHub Issues for task status and `DEVELOPMENT_ROADMAP.md` for roadmap-stage or initiative progress. The engine and language are unconfirmed. Do not write game implementation code or select dependencies/tools unless explicitly requested and supported by approved decisions. Present technical options with trade-offs; clearly label recommendations as proposals.
