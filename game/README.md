@@ -1,3 +1,3 @@
 # Game project area
 
-Reserved for future game project files. No engine, programming language, runtime, or build pipeline has been selected. Do not add implementation code or generated project scaffolding until the relevant technical decisions and task are approved.
+Owner decision A5 selects stable Godot 4.8. The programming language, exact engine patch, export setup, and implementation architecture are not yet finalized. No game code or Godot project exists. Do not add implementation or generated project scaffolding until an explicit task and required technical choices are approved.

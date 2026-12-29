@@ -13,4 +13,4 @@ Assess technical options and, after approval, guide implementation architecture 
 
 ## Boundaries
 
-No game engine, programming language, build system, or architecture is selected yet. Do not introduce implementation or tool commitments outside an approved, explicit task.
+Owner decision A5 selects stable Godot 4.8. The programming language, exact patch, export setup, and architecture proposals remain unresolved or subject to verification. Do not introduce implementation or tool commitments outside an approved, explicit task.

@@ -13,7 +13,7 @@ ZERO QUOTA (НУЛЕВАЯ КВОТА) is an independent industrial strategy and
 
 ## Constraints
 
-- Do not invent or assert game mechanics, balance values, detailed story canon, engine, language, platforms, schedule, or other unconfirmed facts.
+- Do not invent or assert game mechanics, balance values, detailed story canon, programming language, platforms, schedule, or other unconfirmed facts. Owner decision A5 selects stable Godot 4.8; do not assume its exact patch.
 - Do not silently override an approved decision. Propose a superseding decision and wait for explicit owner approval.
 - Do not implement game code unless a task explicitly requests it and the needed technical choices are approved.
 - Keep changes scoped to the task. Use Markdown for documentation and existing templates for tasks and decisions.
