@@ -1,6 +1,6 @@
 # Documentation
 
-This directory holds project documentation grouped by discipline. Start with the project [status](../PROJECT_STATUS.md), [roadmap](../DEVELOPMENT_ROADMAP.md), [approved decisions](../OWNER_DECISIONS.md), and [open questions](../OPEN_QUESTIONS.md).
+This directory holds project documentation grouped by discipline. Start with the [roadmap](../DEVELOPMENT_ROADMAP.md), [approved decisions](../OWNER_DECISIONS.md), and [open questions](../OPEN_QUESTIONS.md). Use `PROJECT_STATUS.md` as an additional status source if it exists.
 
 - [Concept](concept/README.md)
 - [Game design](game-design/README.md)

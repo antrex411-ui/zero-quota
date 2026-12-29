@@ -14,7 +14,7 @@ This workflow is the shared process for human contributors and external AI colla
 
 ## Task statuses
 
-Use `Backlog`, `Ready`, `In progress`, `Blocked`, `In review`, and `Done` consistently in Issues and task records. Identify blockers and their owners. Do not use `Done` to mean merely drafted or proposed.
+For tasks in Issues and task records, use `Backlog`, `Ready`, `In progress`, `Blocked`, `In review`, and `Done`. In `DEVELOPMENT_ROADMAP.md`, `Not started`, `In progress`, `Blocked`, and `Done` describe roadmap stages and initiatives. Identify blockers and their owners. Do not use `Done` to mean merely drafted or proposed.
 
 ## AI collaboration
 
